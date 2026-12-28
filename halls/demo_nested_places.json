@@ -1,0 +1,68 @@
+{
+  "demo": true,
+  "hall": "nested",
+  "note": "Fixed demo placement for the manual recording. Not a random seed.",
+  "hint": "Probably in rework, otherwise in packing.",
+  "empty_areas": [
+    "blocked stock",
+    "goods receipt"
+  ],
+  "objects": [
+    {
+      "name": "crate-red",
+      "kind": "crate",
+      "color": "#D32F2F",
+      "x": 1.95,
+      "y": 3.4,
+      "radius": 0.28,
+      "ribbon": true,
+      "ribbon_color": "#FFC107",
+      "ribbon_name": "gold",
+      "area": "staging",
+      "visible_share": 1.0,
+      "visible_px": 153.2
+    },
+    {
+      "name": "crate-wrong",
+      "kind": "crate",
+      "color": "#1565C0",
+      "x": 8.45,
+      "y": 2.85,
+      "radius": 0.28,
+      "ribbon": true,
+      "ribbon_color": "#FFC107",
+      "ribbon_name": "gold",
+      "area": "rework",
+      "visible_share": 1.0,
+      "visible_px": 182.5
+    },
+    {
+      "name": "barrel-fallen",
+      "kind": "barrel",
+      "color": "#F57C00",
+      "x": 8.25,
+      "y": 3.7,
+      "radius": 0.42,
+      "ribbon": false,
+      "ribbon_color": null,
+      "ribbon_name": null,
+      "area": "rework",
+      "visible_share": 1.0,
+      "visible_px": 127.3
+    },
+    {
+      "name": "crate-right",
+      "kind": "crate",
+      "color": "#1565C0",
+      "x": 8.45,
+      "y": 6.25,
+      "radius": 0.28,
+      "ribbon": true,
+      "ribbon_color": "#FFFFFF",
+      "ribbon_name": "white",
+      "area": "packing",
+      "visible_share": 1.0,
+      "visible_px": 182.5
+    }
+  ]
+}

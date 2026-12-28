@@ -1,0 +1,9 @@
+- item_id: red_gold
+  description: Red box, gold ribbon
+  expected_qty: 1
+- item_id: blue_white
+  description: Blue box, white ribbon
+  expected_qty: 1
+- item_id: green_red
+  description: Green box, red ribbon
+  expected_qty: 1

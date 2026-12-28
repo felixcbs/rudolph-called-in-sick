@@ -1,0 +1,16 @@
+{
+  "attempt": 6,
+  "brief": "All rooms sit on one side of a long corridor. Do not use an L outline.",
+  "seed": 271301,
+  "accepted": false,
+  "errors": [
+    "staging room size 4.30 x 3.30 m is outside 3.0-3.6 by 3.0-3.8",
+    "every room must open onto the corridor"
+  ],
+  "size_m": [
+    14.6,
+    8.6
+  ],
+  "tour_s": 256,
+  "file": "halls/test-series/corridor-side/attempt_6.json"
+}

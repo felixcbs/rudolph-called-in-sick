@@ -1,0 +1,15 @@
+{
+  "attempt": 2,
+  "brief": "The outline is U or T. It is not a rectangle and not an L.",
+  "seed": 271303,
+  "accepted": false,
+  "errors": [
+    "same area-door graph and similar outline as nested"
+  ],
+  "size_m": [
+    10.4,
+    8.7
+  ],
+  "tour_s": 274,
+  "file": "halls/test-series/u-or-t/attempt_2.json"
+}

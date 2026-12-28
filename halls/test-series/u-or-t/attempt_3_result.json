@@ -1,0 +1,13 @@
+{
+  "attempt": 3,
+  "brief": "The outline is U or T. It is not a rectangle and not an L.",
+  "seed": 271303,
+  "accepted": true,
+  "errors": [],
+  "size_m": [
+    10.8,
+    9.6
+  ],
+  "tour_s": 245,
+  "file": "halls/test-series/u-or-t/attempt_3.json"
+}

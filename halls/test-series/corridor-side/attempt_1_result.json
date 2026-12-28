@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "brief": "All rooms sit on one side of a long corridor. Do not use an L outline.",
+  "seed": 271301,
+  "accepted": false,
+  "errors": [
+    "same area-door graph and similar outline as single-side-corridor"
+  ],
+  "size_m": [
+    16.0,
+    5.2
+  ],
+  "tour_s": 267,
+  "file": "halls/test-series/corridor-side/attempt_1.json"
+}

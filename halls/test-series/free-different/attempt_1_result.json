@@ -1,0 +1,16 @@
+{
+  "attempt": 1,
+  "brief": "Free choice. Make the hall as different as possible from a corridor, from rooms behind rooms, from a U, and from a T. At most one hall in this series may have an L outline.",
+  "seed": 271304,
+  "accepted": false,
+  "errors": [
+    "staging lane is 1.75 m from a side wall, not 0.8 m",
+    "staging visibility 0.47 is under 0.85"
+  ],
+  "size_m": [
+    12.6,
+    9.0
+  ],
+  "tour_s": 254,
+  "file": "halls/test-series/free-different/attempt_1.json"
+}

@@ -1,0 +1,223 @@
+[
+  {
+    "brief": "corridor-side",
+    "seed": 271305,
+    "first_seed": 271301,
+    "first_seed_accepted": false,
+    "accepted": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "accepted": false,
+        "errors": [
+          "same area-door graph and similar outline as single-side-corridor"
+        ],
+        "size_m": [
+          16.0,
+          5.2
+        ],
+        "tour_s": 267
+      },
+      {
+        "attempt": 2,
+        "accepted": false,
+        "errors": [
+          "every room must open onto the corridor"
+        ],
+        "size_m": [
+          13.6,
+          8.6
+        ],
+        "tour_s": 242
+      },
+      {
+        "attempt": 3,
+        "accepted": false,
+        "errors": [
+          "same area-door graph and similar outline as single-side-corridor"
+        ],
+        "size_m": [
+          16.0,
+          5.4
+        ],
+        "tour_s": 255
+      },
+      {
+        "attempt": 4,
+        "accepted": false,
+        "errors": [
+          "staging room size 4.00 x 3.30 m is outside 3.0-3.6 by 3.0-3.8",
+          "every room must open onto the corridor"
+        ],
+        "size_m": [
+          14.3,
+          8.6
+        ],
+        "tour_s": 257
+      },
+      {
+        "attempt": 5,
+        "accepted": false,
+        "errors": [
+          "same area-door graph and similar outline as single-side-corridor"
+        ],
+        "size_m": [
+          15.9,
+          5.4
+        ],
+        "tour_s": 255
+      },
+      {
+        "attempt": 6,
+        "accepted": false,
+        "errors": [
+          "staging room size 4.30 x 3.30 m is outside 3.0-3.6 by 3.0-3.8",
+          "every room must open onto the corridor"
+        ],
+        "size_m": [
+          14.6,
+          8.6
+        ],
+        "tour_s": 256
+      },
+      {
+        "attempt": "retry-1",
+        "accepted": true,
+        "errors": [],
+        "size_m": [
+          15.5,
+          6.6
+        ],
+        "tour_s": 267
+      }
+    ],
+    "hall": "single-row-corridor",
+    "title": "Five rooms along one long south corridor",
+    "outline": "rectangle",
+    "via_rooms": 0,
+    "size_m": [
+      15.5,
+      6.6
+    ],
+    "tour_s": 267,
+    "file": "halls/test-series/corridor-side/accepted.json"
+  },
+  {
+    "brief": "rooms-behind",
+    "seed": 271302,
+    "accepted": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "accepted": true,
+        "errors": [],
+        "size_m": [
+          10.4,
+          8.7
+        ],
+        "tour_s": 261
+      }
+    ],
+    "hall": "u-hall-nested-2",
+    "title": "U-shaped hall with two rooms behind rooms",
+    "outline": "U",
+    "via_rooms": 2,
+    "size_m": [
+      10.4,
+      8.7
+    ],
+    "tour_s": 261,
+    "file": "halls/test-series/rooms-behind/accepted.json"
+  },
+  {
+    "brief": "u-or-t",
+    "seed": 271303,
+    "accepted": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "accepted": false,
+        "errors": [
+          "staging room size 3.90 x 3.30 m is outside 3.0-3.6 by 3.0-3.8"
+        ],
+        "size_m": [
+          14.2,
+          8.6
+        ],
+        "tour_s": 248
+      },
+      {
+        "attempt": 2,
+        "accepted": false,
+        "errors": [
+          "same area-door graph and similar outline as nested"
+        ],
+        "size_m": [
+          10.4,
+          8.7
+        ],
+        "tour_s": 274
+      },
+      {
+        "attempt": 3,
+        "accepted": true,
+        "errors": [],
+        "size_m": [
+          10.8,
+          9.6
+        ],
+        "tour_s": 245
+      }
+    ],
+    "hall": "t-hall-direct",
+    "title": "T-shaped hall: three rooms on the bar, two rooms in the stem, all opening onto one cross aisle",
+    "outline": "T",
+    "via_rooms": 0,
+    "size_m": [
+      10.8,
+      9.6
+    ],
+    "tour_s": 245,
+    "file": "halls/test-series/u-or-t/accepted.json"
+  },
+  {
+    "brief": "free-different",
+    "seed": 271304,
+    "accepted": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "accepted": false,
+        "errors": [
+          "staging lane is 1.75 m from a side wall, not 0.8 m",
+          "staging visibility 0.47 is under 0.85"
+        ],
+        "size_m": [
+          12.6,
+          9.0
+        ],
+        "tour_s": 254
+      },
+      {
+        "attempt": 2,
+        "accepted": true,
+        "errors": [],
+        "size_m": [
+          14.4,
+          7.0
+        ],
+        "tour_s": 281
+      }
+    ],
+    "hall": "hub-rect",
+    "title": "Rectangular hub: twin side stacks with central staging cell",
+    "outline": "rectangle",
+    "via_rooms": 0,
+    "size_m": [
+      14.4,
+      7.0
+    ],
+    "tour_s": 281,
+    "file": "halls/test-series/free-different/accepted.json"
+  }
+]

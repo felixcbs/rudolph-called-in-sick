@@ -1,0 +1,9 @@
+{
+  "attempt": 6,
+  "brief": "Free choice. Make the hall as different as possible from a corridor, from rooms behind rooms, and from a simple rectangle.",
+  "seed": 4404,
+  "accepted": false,
+  "errors": [
+    "ValueError: model reply has no JSON object"
+  ]
+}

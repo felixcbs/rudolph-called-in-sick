@@ -1,0 +1,1020 @@
+{
+  "checked_at": "2026-12-26T16:41:28.779443+00:00",
+  "simulation_running": false,
+  "environment_name": "present-finder",
+  "floor_z": -0.01,
+  "objects": [
+    {
+      "id": "floor",
+      "name": "floor",
+      "primitive_type": "ground",
+      "position": {
+        "x": 2.0,
+        "y": 0.0,
+        "z": -0.01
+      },
+      "size": [
+        10.0,
+        5.0,
+        0.02
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#D3D3D3"
+    },
+    {
+      "id": "wall-west",
+      "name": "wall-west",
+      "primitive_type": "box",
+      "position": {
+        "x": -3.0,
+        "y": 0.0,
+        "z": 1.2
+      },
+      "size": [
+        0.1,
+        5.1,
+        2.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#D8C8A8"
+    },
+    {
+      "id": "wall-east",
+      "name": "wall-east",
+      "primitive_type": "box",
+      "position": {
+        "x": 7.0,
+        "y": 0.0,
+        "z": 1.2
+      },
+      "size": [
+        0.1,
+        5.1,
+        2.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#D8C8A8"
+    },
+    {
+      "id": "wall-south",
+      "name": "wall-south",
+      "primitive_type": "box",
+      "position": {
+        "x": 2.0,
+        "y": -2.5,
+        "z": 1.2
+      },
+      "size": [
+        10.0,
+        0.1,
+        2.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#D8C8A8"
+    },
+    {
+      "id": "wall-north",
+      "name": "wall-north",
+      "primitive_type": "box",
+      "position": {
+        "x": 2.0,
+        "y": 2.5,
+        "z": 1.2
+      },
+      "size": [
+        10.0,
+        0.1,
+        2.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#D8C8A8"
+    },
+    {
+      "id": "divider-south",
+      "name": "divider-south",
+      "primitive_type": "box",
+      "position": {
+        "x": 3.0,
+        "y": -2.2,
+        "z": 1.2
+      },
+      "size": [
+        0.1,
+        0.6,
+        2.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#D8C8A8"
+    },
+    {
+      "id": "divider-north",
+      "name": "divider-north",
+      "primitive_type": "box",
+      "position": {
+        "x": 3.0,
+        "y": 1.1,
+        "z": 1.2
+      },
+      "size": [
+        0.1,
+        2.8,
+        2.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#D8C8A8"
+    },
+    {
+      "id": "tree-trunk",
+      "name": "tree-trunk",
+      "primitive_type": "cylinder",
+      "position": {
+        "x": -2.2,
+        "y": 1.7,
+        "z": 0.15
+      },
+      "size": [
+        0.16,
+        0.16,
+        0.3
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#795548"
+    },
+    {
+      "id": "tree-top-lower",
+      "name": "tree-top-lower",
+      "primitive_type": "cylinder",
+      "position": {
+        "x": -2.2,
+        "y": 1.7,
+        "z": 0.5
+      },
+      "size": [
+        1.0,
+        1.0,
+        0.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#1B5E20"
+    },
+    {
+      "id": "tree-top-middle",
+      "name": "tree-top-middle",
+      "primitive_type": "cylinder",
+      "position": {
+        "x": -2.2,
+        "y": 1.7,
+        "z": 0.9
+      },
+      "size": [
+        0.7,
+        0.7,
+        0.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#1B5E20"
+    },
+    {
+      "id": "tree-top-upper",
+      "name": "tree-top-upper",
+      "primitive_type": "cylinder",
+      "position": {
+        "x": -2.2,
+        "y": 1.7,
+        "z": 1.3
+      },
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#1B5E20"
+    },
+    {
+      "id": "sofa-seat",
+      "name": "sofa-seat",
+      "primitive_type": "box",
+      "position": {
+        "x": 1.8,
+        "y": 2.0,
+        "z": 0.2
+      },
+      "size": [
+        1.6,
+        0.7,
+        0.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#808080"
+    },
+    {
+      "id": "sofa-back",
+      "name": "sofa-back",
+      "primitive_type": "box",
+      "position": {
+        "x": 1.8,
+        "y": 2.27,
+        "z": 0.6
+      },
+      "size": [
+        1.6,
+        0.15,
+        0.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#808080"
+    },
+    {
+      "id": "fireplace-body",
+      "name": "fireplace-body",
+      "primitive_type": "box",
+      "position": {
+        "x": 6.7,
+        "y": 1.0,
+        "z": 0.6
+      },
+      "size": [
+        0.4,
+        1.4,
+        1.2
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#424242"
+    },
+    {
+      "id": "fireplace-opening",
+      "name": "fireplace-opening",
+      "primitive_type": "box",
+      "position": {
+        "x": 6.49,
+        "y": 1.0,
+        "z": 0.35
+      },
+      "size": [
+        0.02,
+        0.7,
+        0.6
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#000000"
+    },
+    {
+      "id": "fire",
+      "name": "fire",
+      "primitive_type": "box",
+      "position": {
+        "x": 6.47,
+        "y": 1.0,
+        "z": 0.2
+      },
+      "size": [
+        0.02,
+        0.4,
+        0.25
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#FF6D00"
+    },
+    {
+      "id": "present-red",
+      "name": "present-red",
+      "primitive_type": "box",
+      "position": {
+        "x": -1.5,
+        "y": 1.1,
+        "z": 0.2
+      },
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#D32F2F"
+    },
+    {
+      "id": "present-yellow",
+      "name": "present-yellow",
+      "primitive_type": "box",
+      "position": {
+        "x": 1.6,
+        "y": 1.2,
+        "z": 0.2
+      },
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#FDD835"
+    },
+    {
+      "id": "present-blue",
+      "name": "present-blue",
+      "primitive_type": "box",
+      "position": {
+        "x": 5.9,
+        "y": -0.2,
+        "z": 0.2
+      },
+      "size": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#1565C0"
+    },
+    {
+      "id": "ribbon-red-x",
+      "name": "ribbon-red-x",
+      "primitive_type": "box",
+      "position": {
+        "x": -1.5,
+        "y": 1.1,
+        "z": 0.215
+      },
+      "size": [
+        0.46,
+        0.08,
+        0.43
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#FFC107"
+    },
+    {
+      "id": "ribbon-red-y",
+      "name": "ribbon-red-y",
+      "primitive_type": "box",
+      "position": {
+        "x": -1.5,
+        "y": 1.1,
+        "z": 0.215
+      },
+      "size": [
+        0.08,
+        0.46,
+        0.43
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#FFC107"
+    },
+    {
+      "id": "ribbon-blue-x",
+      "name": "ribbon-blue-x",
+      "primitive_type": "box",
+      "position": {
+        "x": 5.9,
+        "y": -0.2,
+        "z": 0.215
+      },
+      "size": [
+        0.46,
+        0.08,
+        0.43
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "ribbon-blue-y",
+      "name": "ribbon-blue-y",
+      "primitive_type": "box",
+      "position": {
+        "x": 5.9,
+        "y": -0.2,
+        "z": 0.215
+      },
+      "size": [
+        0.08,
+        0.46,
+        0.43
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "ribbon-yellow-x",
+      "name": "ribbon-yellow-x",
+      "primitive_type": "box",
+      "position": {
+        "x": 1.6,
+        "y": 1.2,
+        "z": 0.215
+      },
+      "size": [
+        0.46,
+        0.08,
+        0.43
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#7B1FA2"
+    },
+    {
+      "id": "ribbon-yellow-y",
+      "name": "ribbon-yellow-y",
+      "primitive_type": "box",
+      "position": {
+        "x": 1.6,
+        "y": 1.2,
+        "z": 0.215
+      },
+      "size": [
+        0.08,
+        0.46,
+        0.43
+      ],
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "color": "#7B1FA2"
+    }
+  ],
+  "waypoints": [
+    {
+      "id": "tree",
+      "name": "tree",
+      "position": {
+        "x": -0.6,
+        "y": 0.1,
+        "z": 0.0
+      },
+      "rotation": {
+        "w": 0.4067366430758002,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.9135454576426009
+      }
+    },
+    {
+      "id": "sofa",
+      "name": "sofa",
+      "position": {
+        "x": 1.2,
+        "y": -0.2,
+        "z": 0.0
+      },
+      "rotation": {
+        "w": 0.7986355100472928,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.6018150231520483
+      }
+    },
+    {
+      "id": "passage_a",
+      "name": "passage_a",
+      "position": {
+        "x": 2.2,
+        "y": -1.1,
+        "z": 0.0
+      },
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "id": "passage_b",
+      "name": "passage_b",
+      "position": {
+        "x": 3.8,
+        "y": -1.1,
+        "z": 0.0
+      },
+      "rotation": {
+        "w": 1.0,
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    {
+      "id": "fireplace",
+      "name": "fireplace",
+      "position": {
+        "x": 4.8,
+        "y": 0.4,
+        "z": 0.0
+      },
+      "rotation": {
+        "w": 0.9681476403781077,
+        "x": 0.0,
+        "y": 0.0,
+        "z": -0.25038000405444144
+      }
+    }
+  ],
+  "robot_start": {
+    "name": "jarvis",
+    "position": {
+      "x": 0.5,
+      "y": -1.8,
+      "z": 0.2883725003025581
+    },
+    "rotation": {
+      "w": 0.7071067811865476,
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.7071067811865475
+    },
+    "yaw_rad": 1.5707963267948966
+  },
+  "specification": {
+    "objects": {
+      "floor": {
+        "type": "ground",
+        "pos": [
+          2.0,
+          0.0,
+          -0.01
+        ],
+        "size": [
+          10.0,
+          5.0,
+          0.02
+        ]
+      },
+      "wall-west": {
+        "type": "box",
+        "pos": [
+          -3.0,
+          0.0,
+          1.2
+        ],
+        "size": [
+          0.1,
+          5.1,
+          2.4
+        ]
+      },
+      "wall-east": {
+        "type": "box",
+        "pos": [
+          7.0,
+          0.0,
+          1.2
+        ],
+        "size": [
+          0.1,
+          5.1,
+          2.4
+        ]
+      },
+      "wall-south": {
+        "type": "box",
+        "pos": [
+          2.0,
+          -2.5,
+          1.2
+        ],
+        "size": [
+          10.0,
+          0.1,
+          2.4
+        ]
+      },
+      "wall-north": {
+        "type": "box",
+        "pos": [
+          2.0,
+          2.5,
+          1.2
+        ],
+        "size": [
+          10.0,
+          0.1,
+          2.4
+        ]
+      },
+      "divider-south": {
+        "type": "box",
+        "pos": [
+          3.0,
+          -2.2,
+          1.2
+        ],
+        "size": [
+          0.1,
+          0.6,
+          2.4
+        ]
+      },
+      "divider-north": {
+        "type": "box",
+        "pos": [
+          3.0,
+          1.1,
+          1.2
+        ],
+        "size": [
+          0.1,
+          2.8,
+          2.4
+        ]
+      },
+      "tree-trunk": {
+        "type": "cylinder",
+        "pos": [
+          -2.2,
+          1.7,
+          0.15
+        ],
+        "size": [
+          0.16,
+          0.16,
+          0.3
+        ]
+      },
+      "tree-top-lower": {
+        "type": "cylinder",
+        "pos": [
+          -2.2,
+          1.7,
+          0.5
+        ],
+        "size": [
+          1.0,
+          1.0,
+          0.4
+        ]
+      },
+      "tree-top-middle": {
+        "type": "cylinder",
+        "pos": [
+          -2.2,
+          1.7,
+          0.9
+        ],
+        "size": [
+          0.7,
+          0.7,
+          0.4
+        ]
+      },
+      "tree-top-upper": {
+        "type": "cylinder",
+        "pos": [
+          -2.2,
+          1.7,
+          1.3
+        ],
+        "size": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "sofa-seat": {
+        "type": "box",
+        "pos": [
+          1.8,
+          2.0,
+          0.2
+        ],
+        "size": [
+          1.6,
+          0.7,
+          0.4
+        ]
+      },
+      "sofa-back": {
+        "type": "box",
+        "pos": [
+          1.8,
+          2.27,
+          0.6
+        ],
+        "size": [
+          1.6,
+          0.15,
+          0.4
+        ]
+      },
+      "fireplace-body": {
+        "type": "box",
+        "pos": [
+          6.7,
+          1.0,
+          0.6
+        ],
+        "size": [
+          0.4,
+          1.4,
+          1.2
+        ]
+      },
+      "fireplace-opening": {
+        "type": "box",
+        "pos": [
+          6.49,
+          1.0,
+          0.35
+        ],
+        "size": [
+          0.02,
+          0.7,
+          0.6
+        ]
+      },
+      "fire": {
+        "type": "box",
+        "pos": [
+          6.47,
+          1.0,
+          0.2
+        ],
+        "size": [
+          0.02,
+          0.4,
+          0.25
+        ]
+      },
+      "present-red": {
+        "type": "box",
+        "pos": [
+          -1.5,
+          1.1,
+          0.2
+        ],
+        "size": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "present-yellow": {
+        "type": "box",
+        "pos": [
+          1.6,
+          1.2,
+          0.2
+        ],
+        "size": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "present-blue": {
+        "type": "box",
+        "pos": [
+          5.9,
+          -0.2,
+          0.2
+        ],
+        "size": [
+          0.4,
+          0.4,
+          0.4
+        ]
+      },
+      "ribbon-red-x": {
+        "type": "box",
+        "pos": [
+          -1.5,
+          1.1,
+          0.215
+        ],
+        "size": [
+          0.46,
+          0.08,
+          0.43
+        ],
+        "color": "#FFC107"
+      },
+      "ribbon-red-y": {
+        "type": "box",
+        "pos": [
+          -1.5,
+          1.1,
+          0.215
+        ],
+        "size": [
+          0.08,
+          0.46,
+          0.43
+        ],
+        "color": "#FFC107"
+      },
+      "ribbon-yellow-x": {
+        "type": "box",
+        "pos": [
+          1.6,
+          1.2,
+          0.215
+        ],
+        "size": [
+          0.46,
+          0.08,
+          0.43
+        ],
+        "color": "#7B1FA2"
+      },
+      "ribbon-yellow-y": {
+        "type": "box",
+        "pos": [
+          1.6,
+          1.2,
+          0.215
+        ],
+        "size": [
+          0.08,
+          0.46,
+          0.43
+        ],
+        "color": "#7B1FA2"
+      },
+      "ribbon-blue-x": {
+        "type": "box",
+        "pos": [
+          5.9,
+          -0.2,
+          0.215
+        ],
+        "size": [
+          0.46,
+          0.08,
+          0.43
+        ],
+        "color": "#FFFFFF"
+      },
+      "ribbon-blue-y": {
+        "type": "box",
+        "pos": [
+          5.9,
+          -0.2,
+          0.215
+        ],
+        "size": [
+          0.08,
+          0.46,
+          0.43
+        ],
+        "color": "#FFFFFF"
+      }
+    },
+    "waypoints": {
+      "tree": [
+        -0.6,
+        0.1,
+        0.0
+      ],
+      "sofa": [
+        1.2,
+        -0.2,
+        0.0
+      ],
+      "passage_a": [
+        2.2,
+        -1.1,
+        0.0
+      ],
+      "passage_b": [
+        3.8,
+        -1.1,
+        0.0
+      ],
+      "fireplace": [
+        4.8,
+        0.4,
+        0.0
+      ]
+    },
+    "robot_start": {
+      "x": 0.5,
+      "y": -1.8,
+      "yaw": 1.5708,
+      "note": "Stored editor pose. Live simulation starts have been observed at y=-1.804."
+    },
+    "floor_z": -0.01
+  },
+  "deviations": []
+}

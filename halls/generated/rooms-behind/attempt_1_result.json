@@ -1,0 +1,13 @@
+{
+  "attempt": 1,
+  "brief": "At least two rooms can only be reached through another room.",
+  "seed": 2202,
+  "accepted": true,
+  "errors": [],
+  "size_m": [
+    10.4,
+    8.6
+  ],
+  "tour_s": 246,
+  "file": "halls/generated/rooms-behind/attempt_1.json"
+}

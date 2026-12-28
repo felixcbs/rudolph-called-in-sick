@@ -1,0 +1,13 @@
+{
+  "attempt": 1,
+  "brief": "All rooms sit on one side of a long corridor.",
+  "seed": 1101,
+  "accepted": true,
+  "errors": [],
+  "size_m": [
+    16.0,
+    5.4
+  ],
+  "tour_s": 255,
+  "file": "halls/generated/corridor-side/attempt_1.json"
+}

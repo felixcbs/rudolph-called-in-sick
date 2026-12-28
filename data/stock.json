@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "order": "2412",
+      "box_color": "blue",
+      "ribbon": "white",
+      "place": "staging"
+    },
+    {
+      "order": "2413",
+      "box_color": "blue",
+      "ribbon": "gold",
+      "place": "goods receipt"
+    },
+    {
+      "order": null,
+      "box_color": "red",
+      "ribbon": "gold",
+      "place": null
+    }
+  ]
+}

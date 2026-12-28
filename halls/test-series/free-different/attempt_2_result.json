@@ -1,0 +1,13 @@
+{
+  "attempt": 2,
+  "brief": "Free choice. Make the hall as different as possible from a corridor, from rooms behind rooms, from a U, and from a T. At most one hall in this series may have an L outline.",
+  "seed": 271304,
+  "accepted": true,
+  "errors": [],
+  "size_m": [
+    14.4,
+    7.0
+  ],
+  "tour_s": 281,
+  "file": "halls/test-series/free-different/attempt_2.json"
+}

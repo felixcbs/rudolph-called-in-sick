@@ -1,0 +1,15 @@
+{
+  "attempt": 1,
+  "brief": "The outline is U or T. It is not a rectangle and not an L.",
+  "seed": 271303,
+  "accepted": false,
+  "errors": [
+    "staging room size 3.90 x 3.30 m is outside 3.0-3.6 by 3.0-3.8"
+  ],
+  "size_m": [
+    14.2,
+    8.6
+  ],
+  "tour_s": 248,
+  "file": "halls/test-series/u-or-t/attempt_1.json"
+}

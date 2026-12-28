@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Rudolph Called in Sick</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <style>
+    :root { font-family: Arial, sans-serif; color: #111; background: #f4f4f4; font-size: 13px; }
+    html, body { width: 100%; height: 100%; margin: 0; overflow: hidden; }
+    body { box-sizing: border-box; padding: 4px; display: flex; flex-direction: column; gap: 4px; }
+    .top { display: flex; gap: 8px; align-items: center; background: #fff; border: 1px solid #ccc; padding: 3px 6px; flex: 0 0 auto; }
+    #status { flex: 1; font-weight: bold; min-width: 0; }
+    /* the columns follow the proportions of both pictures, so both end at the same height */
+    .stage { display: grid; grid-template-columns: 1.2fr 1.7778fr; gap: 4px; flex: 0 0 auto; align-items: start; }
+    .card { background: #fff; border: 1px solid #ccc; padding: 3px 4px; min-height: 0; overflow: hidden; }
+    .map-card, .camera-card { padding: 0; min-width: 0; }
+    #map { width: 100%; height: auto; background: #fff; display: block; }
+    #mapLegend, #cameraMeta { font-size: 11px; line-height: 16px; height: 16px; padding: 0 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    #cameraMeta.live::before { content: "\25CF "; color: #c00; }
+    #cameraFrame { width: 100%; aspect-ratio: 16 / 9; background: #111; overflow: hidden; }
+    #camera { width: 100%; height: 100%; object-fit: contain; background: #111; display: none; }
+    #camera[src] { display: block; }
+    #tasks { flex: 0 0 auto; max-height: 40px; overflow: auto; background: #fff; border: 1px solid #ccc; padding: 3px 6px; }
+    .task { display: inline-block; margin: 0 12px 2px 0; }
+    .task .mark { font-size: 11px; padding: 0 5px; border-radius: 3px; background: #ddd; margin-right: 4px; }
+    .task.active .mark { background: #1d6f42; color: #fff; }
+    .task.paused .mark { background: #e0a100; }
+    .task.done { color: #777; }
+    .chat-line img { display: block; width: 130px; max-width: 100%; margin: 3px 0; background: #111; }
+    #findings { flex: 0 0 auto; max-height: 44px; overflow: auto; background: #fff; border: 1px solid #ccc; padding: 3px 4px; }
+    #findings:empty, #findings.covered { display: none; }
+    .proposal { display: none; gap: 10px; align-items: center; flex: 0 0 auto; }
+    .proposal img { width: 214px; height: 120px; object-fit: contain; background: #111; flex: 0 0 auto; }
+    .proposal button { font-size: 15px; padding: 6px 14px; }
+    #approve { background: #1d6f42; color: #fff; border: 1px solid #1d6f42; border-radius: 3px; }
+    #proposalText { font-weight: bold; margin: 0 0 4px; }
+    button:disabled { opacity: 0.5; cursor: default; }
+    .bottom { display: flex; flex-direction: column; flex: 1 1 0; min-height: 110px; }
+    #chat { height: 100%; overflow: auto; padding-right: 14px; box-sizing: border-box; }
+    .chat-line { font-size: 13px; margin: 0 0 3px; overflow-wrap: anywhere; }
+    .robot-line { font-family: ui-monospace, Menlo, monospace; font-size: 11px; color: #777; margin: 0 0 2px; overflow-wrap: anywhere; }
+    .step-line { font-size: 11px; line-height: 1.35; color: #555; margin: 0 0 2px; padding-left: 8px; border-left: 2px solid #ccc; white-space: pre-wrap; overflow-wrap: anywhere; }
+    .step-line .kind { display: inline-block; width: 44px; color: #888; }
+    .step-line.thinks { color: #1f4e8c; border-left-color: #1f4e8c; }
+    .step-line.next { color: #1d6f42; border-left-color: #1d6f42; }
+    .finding { display: flex; gap: 6px; margin: 0 0 4px; align-items: flex-start; }
+    .finding img { width: 64px; height: 36px; object-fit: cover; }
+    .lower { display: flex; flex-direction: column; gap: 4px; flex: 1 1 0; min-height: 0; }
+    .side { display: flex; flex-direction: column; gap: 4px; flex: 0 0 auto; }
+    @media (min-width: 1100px) { .lower { flex-direction: row; } .side { max-width: 40%; } #findings { max-height: none; } }
+    .foot { display: flex; gap: 4px; flex: 0 0 auto; align-items: flex-start; }
+    details { flex: 1 1 0; min-width: 0; background: #fff; border: 1px solid #ccc; padding: 1px 6px; }
+    details[open] { max-height: 120px; overflow: auto; }
+    label { display: block; font-size: 12px; margin: 3px 0; }
+    input, textarea, button { font-size: 13px; }
+    input, textarea { width: 100%; box-sizing: border-box; padding: 3px 6px; }
+    textarea { min-height: 36px; }
+    button { padding: 3px 8px; cursor: pointer; }
+    .muted { color: #444; }
+    .speaker { font-weight: bold; }
+    #answerError { color: #a00; font-size: 12px; }
+    .chat-card { display: flex; flex-direction: column; flex: 1 1 auto; }
+    #chat { flex: 1 1 auto; height: auto; }
+    #chatForm { display: flex; gap: 4px; margin-top: 4px; flex: 0 0 auto; }
+    #chatInput { flex: 1; }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <span id="status">Ready</span>
+    <button id="stop">Stop</button>
+  </div>
+  <div id="tasks"><span class="muted">No tasks yet.</span></div>
+  <div class="stage">
+    <div class="card map-card">
+      <img id="map" alt="Search map" src="/map">
+      <div id="mapLegend" class="muted">large = found · small = also seen, distance estimated · dashed = next way</div>
+    </div>
+    <div class="card camera-card" id="cameraCard">
+      <div id="cameraFrame"><img id="camera" alt=""></div>
+      <div id="cameraMeta" class="muted">No picture yet.</div>
+    </div>
+  </div>
+  <div class="lower">
+  <div class="side">
+  <div id="findings"></div>
+  <div class="proposal card" id="proposalBox">
+    <img id="proof" alt="Proof photo">
+    <div>
+      <div id="proposalText">Change the stock record?</div>
+      <button id="approve">Approve</button>
+      <button id="reject">Reject</button>
+      <div id="answerError"></div>
+    </div>
+  </div>
+  <div class="proposal card" id="visionBox">
+    <div>
+      <button id="retryVision">Retry</button>
+      <button id="cancelVision">Cancel</button>
+    </div>
+  </div>
+  </div>
+  <div class="bottom">
+    <div class="card chat-card">
+      <div id="chat"></div>
+      <form id="chatForm">
+        <input id="chatInput" type="text" placeholder="Type a command" autocomplete="off">
+        <button id="sendChat" type="submit">Send</button>
+      </form>
+    </div>
+  </div>
+  </div>
+  <div class="foot">
+  <details id="detailsBox">
+    <summary>Details</summary>
+    <pre id="details" class="muted"></pre>
+  </details>
+  <details id="settingsBox">
+    <summary>Settings</summary>
+    <label for="token">API token</label>
+    <input id="token" type="password" value="" autocomplete="off">
+    <label for="showRobotLog"><input id="showRobotLog" type="checkbox"> Show robot log</label>
+    <label for="showSteps"><input id="showSteps" type="checkbox" checked> Show thoughts and actions in the chat</label>
+    <p class="muted">Mission ID: <span id="missionId">none</span></p>
+    <p class="muted">Simulation remaining: <span id="simRemaining">unknown</span></p>
+  </details>
+  </div>
+  <script>
+    const TOKEN_KEY = "finder_token";
+    const state = { missionId: null, questionId: null, lastSeq: 0, answering: false, finished: false };
+    const tokenInput = document.getElementById("token");
+    let pageToken = "";
+    const token = () => pageToken || tokenInput.value.trim();
+    async function loadLocalSession() {
+      try {
+        const response = await fetch("/local-session");
+        if (!response.ok) return;
+        const body = await response.json();
+        pageToken = (body.token || "").trim();
+      } catch (_err) {
+        pageToken = "";
+      }
+    }
+    loadLocalSession();
+    const map = document.getElementById("map");
+    map.addEventListener("load", () => {
+      const ratio = map.naturalWidth / map.naturalHeight;
+      document.querySelector(".stage").style.gridTemplateColumns = ratio + "fr " + 16 / 9 + "fr";
+    });
+    function setImage(img, blob) {
+      const old = img.src;
+      img.src = URL.createObjectURL(blob);
+      if (old.startsWith("blob:")) URL.revokeObjectURL(old);
+    }
+    const camera = document.getElementById("camera");
+    const cameraMeta = document.getElementById("cameraMeta");
+    const PHOTO_MS = 3000;
+    let photoUntil = 0;
+    let shownPhoto = null;
+    function cameraText(text, live) {
+      cameraMeta.textContent = text;
+      cameraMeta.classList.toggle("live", live);
+    }
+    async function refreshLiveCamera() {
+      if (Date.now() < photoUntil) return;
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), 3000);
+      try {
+        const response = await fetch("/camera", { signal: controller.signal });
+        if (!response.ok) {
+          if (camera.src) cameraText("No live picture, last picture shown", false);
+          return;
+        }
+        const blob = await response.blob();
+        if (Date.now() < photoUntil) return;
+        camera.dataset.url = "";
+        setImage(camera, blob);
+        cameraText("Live", true);
+      } catch (_err) {
+        return;
+      } finally {
+        clearTimeout(timer);
+      }
+    }
+    async function cameraLoop() {
+      while (true) {
+        await refreshLiveCamera();
+        await new Promise((resolve) => setTimeout(resolve, 500));
+      }
+    }
+    cameraLoop();
+    const headers = () => ({
+      "Authorization": "Bearer " + token(),
+      "Content-Type": "application/json"
+    });
+    const chat = document.getElementById("chat");
+    const findings = document.getElementById("findings");
+    const showRobotLog = document.getElementById("showRobotLog");
+
+    function scrollNewest(panel) {
+      panel.scrollTop = panel.scrollHeight;
+      requestAnimationFrame(() => { panel.scrollTop = panel.scrollHeight; });
+    }
+
+    function addChat(speaker, text, photoUrl) {
+      const line = document.createElement("div");
+      line.className = "chat-line";
+      const who = document.createElement("span");
+      who.className = "speaker";
+      who.textContent = speaker + ": ";
+      line.appendChild(who);
+      line.appendChild(document.createTextNode(text));
+      if (photoUrl) {
+        const img = document.createElement("img");
+        img.alt = "Photo";
+        img.onload = () => scrollNewest(chat);
+        line.appendChild(img);
+        loadPhoto(photoUrl, img);
+      }
+      chat.appendChild(line);
+      scrollNewest(chat);
+    }
+
+    const showSteps = document.getElementById("showSteps");
+    const STEP_NAMES = { thinks: "Thinks", does: "Does", next: "Next" };
+
+    function addStep(payload) {
+      const line = document.createElement("div");
+      line.className = "step-line " + (payload.kind || "");
+      line.hidden = !showSteps.checked;
+      const kind = document.createElement("span");
+      kind.className = "kind";
+      kind.textContent = STEP_NAMES[payload.kind] || payload.kind || "";
+      line.appendChild(kind);
+      line.appendChild(document.createTextNode(payload.text || ""));
+      chat.appendChild(line);
+      scrollNewest(chat);
+    }
+
+    function addRobotLog(payload) {
+      if (!showRobotLog.checked) return;
+      const line = document.createElement("div");
+      line.className = "robot-line";
+      const source = payload.source || "ROBOT";
+      const text = payload.text || "";
+      line.textContent = source + "  " + text;
+      chat.appendChild(line);
+      scrollNewest(chat);
+    }
+
+    async function loadPhoto(url, img) {
+      if (!url || img.dataset.url === url) return false;
+      img.dataset.url = url;
+      try {
+        const response = await fetch(url, { headers: { "Authorization": "Bearer " + token() } });
+        if (!response.ok) throw new Error("photo not loaded");
+        const blob = await response.blob();
+        if (img.dataset.url !== url) return false;
+        setImage(img, blob);
+        return true;
+      } catch (_err) {
+        if (img.dataset.url === url) img.dataset.url = "";
+        return false;
+      }
+    }
+
+    function localTime(value) {
+      if (!value) return "";
+      const parsed = new Date(value);
+      if (Number.isNaN(parsed.getTime())) return value;
+      return parsed.toLocaleTimeString([], {
+        hour12: false,
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit"
+      });
+    }
+
+    function showTasks(rows) {
+      const box = document.getElementById("tasks");
+      box.replaceChildren();
+      if (!rows.length) {
+        const none = document.createElement("span");
+        none.className = "muted";
+        none.textContent = "No tasks yet.";
+        box.appendChild(none);
+      }
+      for (const row of rows) {
+        const item = document.createElement("span");
+        item.className = "task " + row.status;
+        const mark = document.createElement("span");
+        mark.className = "mark";
+        mark.textContent = row.status;
+        item.appendChild(mark);
+        item.appendChild(document.createTextNode(row.title));
+        box.appendChild(item);
+      }
+    }
+
+    function showLive(payload) {
+      if (payload.status) document.getElementById("status").textContent = payload.status;
+      if (payload.tasks) showTasks(payload.tasks);
+      if (payload.checked) {
+        document.getElementById("details").textContent =
+          "Checked areas: " + JSON.stringify(payload.checked, null, 2);
+      }
+    }
+
+    // a new photo is shown for a moment, then the live picture comes back
+    async function showNewestPhoto(photo) {
+      if (!photo || !photo.url || photo.url === shownPhoto) return;
+      shownPhoto = photo.url;
+      photoUntil = Date.now() + PHOTO_MS;
+      if (!await loadPhoto(photo.url, camera)) return;
+      photoUntil = Date.now() + PHOTO_MS;
+      const name = photo.number ? "Photo " + photo.number : "Photo";
+      cameraText([name, photo.area || "", localTime(photo.time)].filter(Boolean).join(" · "), false);
+    }
+
+    async function refreshSimulation() {
+      try {
+        const response = await fetch("/simulation");
+        if (!response.ok) return;
+        const body = await response.json();
+        const target = document.getElementById("simRemaining");
+        if (body.remaining_s == null) {
+          target.textContent = body.running ? "running" : "not running";
+        } else {
+          target.textContent = Math.round(body.remaining_s) + " s";
+        }
+      } catch (_err) {
+        document.getElementById("simRemaining").textContent = "unknown";
+      }
+    }
+    refreshSimulation();
+    setInterval(refreshSimulation, 1000);
+
+    function handleEvent(event) {
+      if (event.seq != null) state.lastSeq = event.seq;
+      const payload = event.payload || {};
+      if (event.type === "chat_message") {
+        addChat(payload.speaker || "Jarvis", payload.text, payload.photo_url);
+      } else if (event.type === "agent_step") {
+        addStep(payload);
+      } else if (event.type === "robot_log") {
+        addRobotLog(payload);
+      } else if (event.type === "plan_updated") {
+        document.getElementById("details").textContent = JSON.stringify(payload, null, 2);
+      } else if (event.type === "activity") {
+        document.getElementById("status").textContent = payload.text;
+      } else if (event.type === "search_update") {
+        showLive(payload);
+        loadPhoto(payload.photo_url, document.getElementById("map"));
+        if (payload.camera_photos && payload.camera_photos.length) {
+          showNewestPhoto(payload.camera_photos[payload.camera_photos.length - 1]);
+        } else if (payload.camera_url) {
+          showNewestPhoto({
+            url: payload.camera_url,
+            number: payload.camera_number,
+            area: payload.camera_area || payload.area,
+            time: payload.camera_time || event.timestamp
+          });
+        }
+      } else if (event.type === "finding") {
+        const box = document.createElement("div");
+        box.className = "finding";
+        if (payload.photo_url) {
+          const img = document.createElement("img");
+          box.appendChild(img);
+          loadPhoto(payload.photo_url, img);
+        }
+        const text = document.createElement("div");
+        const time = localTime(payload.time || event.timestamp || "");
+        text.textContent = (payload.area || "") + " · " + time + " · " + (payload.sentence || payload.text);
+        box.appendChild(text);
+        findings.appendChild(box);
+        scrollNewest(findings);
+      } else if (event.type === "proposal") {
+        const box = document.getElementById("proposalBox");
+        box.style.display = "flex";
+        findings.classList.add("covered");
+        document.getElementById("answerError").textContent = "";
+        loadPhoto(payload.photo_url, document.getElementById("proof"));
+        document.getElementById("proposalText").textContent = payload.question
+          || ("Change place from " + (payload.old_value || "none")
+            + " to " + (payload.new_value || "unknown") + "?");
+        state.questionId = payload.question_id || "approve_location";
+        document.getElementById("approve").textContent = "Approve";
+        document.getElementById("reject").textContent = "Reject";
+        state.answering = false;
+        scrollNewest(chat);
+        scrollNewest(findings);
+      } else if (event.type === "proposal_decided") {
+        findings.classList.remove("covered");
+        document.getElementById("proposalBox").style.display = "none";
+      } else if (event.type === "question") {
+        state.questionId = payload.question_id;
+        if (payload.question_id === "vision_retry") {
+          document.getElementById("visionBox").style.display = "flex";
+          document.getElementById("status").textContent = payload.text;
+        } else if (payload.question_id === "confirm_sighting") {
+          const box = document.getElementById("proposalBox");
+          box.style.display = "flex";
+          document.getElementById("answerError").textContent = "";
+          if (payload.photo_url) {
+            loadPhoto(payload.photo_url, document.getElementById("proof"));
+          }
+          document.getElementById("proposalText").textContent = payload.text || "";
+          document.getElementById("approve").textContent = "Yes";
+          document.getElementById("reject").textContent = "No";
+          state.answering = false;
+        }
+      } else if (event.type === "mission_finished") {
+        state.finished = true;
+        const status = document.getElementById("status");
+        if (!status.textContent.startsWith("Place changed to")) {
+          status.textContent = payload.summary;
+        }
+        document.getElementById("proposalBox").style.display = "none";
+        document.getElementById("visionBox").style.display = "none";
+        scrollNewest(chat);
+        scrollNewest(findings);
+      }
+    }
+
+    async function followEvents() {
+      const missionId = state.missionId;
+      state.finished = false;
+      while (state.missionId === missionId && !state.finished) {
+        try {
+          await readEvents();
+        } catch (_err) {
+        }
+        await new Promise((resolve) => setTimeout(resolve, 1000));
+      }
+    }
+
+    async function readEvents() {
+      const response = await fetch("/missions/" + state.missionId + "/events", {
+        headers: {
+          "Authorization": "Bearer " + token(),
+          "Last-Event-ID": String(state.lastSeq)
+        }
+      });
+      if (!response.ok) return;
+      const reader = response.body.getReader();
+      const decoder = new TextDecoder();
+      let buffer = "";
+      while (true) {
+        const chunk = await reader.read();
+        if (chunk.done) break;
+        buffer += decoder.decode(chunk.value, { stream: true });
+        const parts = buffer.split("\n\n");
+        buffer = parts.pop();
+        for (const part of parts) {
+          const dataLine = part.split("\n").find((line) => line.startsWith("data: "));
+          if (dataLine) handleEvent(JSON.parse(dataLine.slice(6)));
+        }
+      }
+    }
+
+    async function answer(value) {
+      if (!state.missionId || !state.questionId || state.answering) return;
+      state.answering = true;
+      document.getElementById("answerError").textContent = "";
+      try {
+        const response = await fetch("/missions/" + state.missionId + "/commands", {
+          method: "POST",
+          headers: headers(),
+          body: JSON.stringify({
+            command_id: value + "-" + Date.now(),
+            type: "answer",
+            payload: { question_id: state.questionId, answer: value }
+          })
+        });
+        if (!response.ok) {
+          const body = await response.json().catch(() => ({}));
+          document.getElementById("answerError").textContent = body.detail || "Answer failed.";
+          document.getElementById("status").textContent = body.detail || "Answer failed.";
+          state.answering = false;
+          return;
+        }
+        document.getElementById("proposalBox").style.display = "none";
+        document.getElementById("visionBox").style.display = "none";
+      } catch (_err) {
+        document.getElementById("answerError").textContent = "Answer failed.";
+        state.answering = false;
+      }
+    }
+    async function ensureSession() {
+      if (state.missionId) return;
+      const response = await fetch("/session");
+      if (!response.ok) return;
+      const body = await response.json();
+      if (body.mission_id) {
+        state.missionId = body.mission_id;
+        document.getElementById("missionId").textContent = body.mission_id;
+        followEvents();
+      }
+    }
+    async function sendChat(text) {
+      const message = (text || "").trim();
+      if (!message) return;
+      const stop = /^(stop|halt|stopp|wait|warte)[.!]?$/i.test(message);
+      document.getElementById("status").textContent = stop ? "Stopping" : "Thinking";
+      await loadLocalSession();
+      try {
+        const response = await fetch("/chat", {
+          method: "POST",
+          headers: headers(),
+          body: JSON.stringify({ text: message })
+        });
+        const body = await response.json().catch(() => ({}));
+        if (body.mission_id && body.mission_id !== state.missionId) {
+          state.missionId = body.mission_id;
+          state.lastSeq = 0;
+          document.getElementById("missionId").textContent = body.mission_id;
+          followEvents();
+        } else {
+          await ensureSession();
+        }
+        if (!response.ok) {
+          document.getElementById("status").textContent = stop ? "Stopped" : "Ready";
+        }
+      } catch (_err) {
+        document.getElementById("status").textContent = "Ready";
+      }
+    }
+    document.getElementById("chatForm").onsubmit = async (event) => {
+      event.preventDefault();
+      const input = document.getElementById("chatInput");
+      const text = input.value;
+      input.value = "";
+      await sendChat(text);
+    };
+    document.getElementById("stop").onclick = () => sendChat("stop");
+    document.getElementById("approve").onclick = () => answer("yes");
+    document.getElementById("reject").onclick = () => answer("no");
+    document.getElementById("retryVision").onclick = () => {
+      state.questionId = "vision_retry";
+      answer("retry");
+    };
+    document.getElementById("cancelVision").onclick = () => {
+      state.questionId = "vision_retry";
+      answer("cancel");
+    };
+    async function boot() {
+      await loadLocalSession();
+      for (let i = 0; i < 120; i += 1) {
+        try {
+          const health = await fetch("/health");
+          if (health.ok) {
+            const body = await health.json();
+            if (body.state === "ready" || body.state === "busy") {
+              document.getElementById("status").textContent = "Ready";
+              break;
+            }
+          }
+        } catch (_err) {
+        }
+        await new Promise((resolve) => setTimeout(resolve, 500));
+      }
+      await ensureSession();
+    }
+    boot();
+    showSteps.onchange = () => {
+      document.querySelectorAll(".step-line").forEach((line) => {
+        line.hidden = !showSteps.checked;
+      });
+      scrollNewest(chat);
+    };
+    showRobotLog.onchange = () => {
+      document.querySelectorAll(".robot-line").forEach((line) => {
+        line.hidden = !showRobotLog.checked;
+      });
+      scrollNewest(chat);
+    };
+  </script>
+</body>
+</html>

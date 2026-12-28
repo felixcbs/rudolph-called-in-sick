@@ -1,0 +1,4340 @@
+{
+  "source": "original scene settings",
+  "note": "Copied once. Shift only world x and y. Leave z unchanged.",
+  "groups": {
+    "santa": [
+      {
+        "size": {
+          "x": 0.48,
+          "y": 0.48,
+          "z": 0.2
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 1.84,
+              "y": 3.44,
+              "z": 0.2
+            },
+            "min": {
+              "x": 1.36,
+              "y": 2.96,
+              "z": 0.0
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 1.6,
+              "y": 3.2,
+              "z": 0.0
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.48,
+                  "y": 0.48,
+                  "z": 0.2
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.1
+                }
+              }
+            ],
+            "color": "#000000",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 0.1
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 0.0
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 0.2
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 284.09935,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.036191,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.48,
+              "y": 0.48,
+              "z": 0.2
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.0,
+              "bbox": {
+                "max": {
+                  "x": 1.84,
+                  "y": 3.44,
+                  "z": 0.2
+                },
+                "min": {
+                  "x": 1.36,
+                  "y": 2.96,
+                  "z": 0.0
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 0.2,
+              "bbox": {
+                "max": {
+                  "x": 1.84,
+                  "y": 3.44,
+                  "z": 0.2
+                },
+                "min": {
+                  "x": 1.36,
+                  "y": 2.96,
+                  "z": 0.0
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.48,
+                  "y": 0.48,
+                  "z": 0.2
+                },
+                "center": {
+                  "x": 1.6,
+                  "y": 3.2,
+                  "z": 0.1
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#000000",
+            "fixed": true,
+            "height": 0.2,
+            "radius": 0.24,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#000000",
+          "fixed": true,
+          "height": 0.2,
+          "radius": 0.24,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "santa-boots",
+        "position": {
+          "x": 1.6,
+          "y": 3.2,
+          "z": 0.1
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 284.09935,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.036191,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.64,
+          "y": 0.64,
+          "z": 0.8
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 1.92,
+              "y": 3.52,
+              "z": 1.0
+            },
+            "min": {
+              "x": 1.28,
+              "y": 2.88,
+              "z": 0.2
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 1.6,
+              "y": 3.2,
+              "z": 0.19999999999999996
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.64,
+                  "y": 0.64,
+                  "z": 0.8
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.4
+                }
+              }
+            ],
+            "color": "#D32F2F",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 0.6
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 0.2
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.0
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 2020.26815,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.257359,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.64,
+              "y": 0.64,
+              "z": 0.8
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.2,
+              "bbox": {
+                "max": {
+                  "x": 1.92,
+                  "y": 3.52,
+                  "z": 1.0
+                },
+                "min": {
+                  "x": 1.28,
+                  "y": 2.88,
+                  "z": 0.2
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 1.0,
+              "bbox": {
+                "max": {
+                  "x": 1.92,
+                  "y": 3.52,
+                  "z": 1.0
+                },
+                "min": {
+                  "x": 1.28,
+                  "y": 2.88,
+                  "z": 0.2
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.64,
+                  "y": 0.64,
+                  "z": 0.8
+                },
+                "center": {
+                  "x": 1.6,
+                  "y": 3.2,
+                  "z": 0.6
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#D32F2F",
+            "fixed": true,
+            "height": 0.8,
+            "radius": 0.32,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#D32F2F",
+          "fixed": true,
+          "height": 0.8,
+          "radius": 0.32,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "santa-body",
+        "position": {
+          "x": 1.6,
+          "y": 3.2,
+          "z": 0.6
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 2020.26815,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.257359,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.66,
+          "y": 0.66,
+          "z": 0.1
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 1.93,
+              "y": 3.53,
+              "z": 0.65
+            },
+            "min": {
+              "x": 1.27,
+              "y": 2.87,
+              "z": 0.55
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 1.6,
+              "y": 3.2,
+              "z": 0.5499999999999999
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.66,
+                  "y": 0.66,
+                  "z": 0.1
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.05
+                }
+              }
+            ],
+            "color": "#000000",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 0.6
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 0.55
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 0.65
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 268.5642,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.034212,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.66,
+              "y": 0.66,
+              "z": 0.1
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.55,
+              "bbox": {
+                "max": {
+                  "x": 1.93,
+                  "y": 3.53,
+                  "z": 0.65
+                },
+                "min": {
+                  "x": 1.27,
+                  "y": 2.87,
+                  "z": 0.55
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 0.65,
+              "bbox": {
+                "max": {
+                  "x": 1.93,
+                  "y": 3.53,
+                  "z": 0.65
+                },
+                "min": {
+                  "x": 1.27,
+                  "y": 2.87,
+                  "z": 0.55
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.66,
+                  "y": 0.66,
+                  "z": 0.1
+                },
+                "center": {
+                  "x": 1.6,
+                  "y": 3.2,
+                  "z": 0.6
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#000000",
+            "fixed": true,
+            "height": 0.1,
+            "radius": 0.33,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#000000",
+          "fixed": true,
+          "height": 0.1,
+          "radius": 0.33,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "santa-belt",
+        "position": {
+          "x": 1.6,
+          "y": 3.2,
+          "z": 0.6
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 268.5642,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.034212,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.32,
+          "y": 0.32,
+          "z": 0.26
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 1.76,
+              "y": 3.36,
+              "z": 1.26
+            },
+            "min": {
+              "x": 1.44,
+              "y": 3.04,
+              "z": 1.0
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 1.6,
+              "y": 3.2,
+              "z": 0.9999999999999998
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.32,
+                  "y": 0.32,
+                  "z": 0.26
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.13
+                }
+              }
+            ],
+            "color": "#F2C6A0",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.13
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.0
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.26
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 164.1435,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.02091,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.32,
+              "y": 0.32,
+              "z": 0.26
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 1.0,
+              "bbox": {
+                "max": {
+                  "x": 1.76,
+                  "y": 3.36,
+                  "z": 1.26
+                },
+                "min": {
+                  "x": 1.44,
+                  "y": 3.04,
+                  "z": 1.0
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 1.26,
+              "bbox": {
+                "max": {
+                  "x": 1.76,
+                  "y": 3.36,
+                  "z": 1.26
+                },
+                "min": {
+                  "x": 1.44,
+                  "y": 3.04,
+                  "z": 1.0
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.32,
+                  "y": 0.32,
+                  "z": 0.26
+                },
+                "center": {
+                  "x": 1.6,
+                  "y": 3.2,
+                  "z": 1.13
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#F2C6A0",
+            "fixed": true,
+            "height": 0.26,
+            "radius": 0.16,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#F2C6A0",
+          "fixed": true,
+          "height": 0.26,
+          "radius": 0.16,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "santa-head",
+        "position": {
+          "x": 1.6,
+          "y": 3.2,
+          "z": 1.13
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 164.1435,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.02091,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.26,
+          "y": 0.1,
+          "z": 0.24
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 1.73,
+              "y": 3.1,
+              "z": 1.18
+            },
+            "min": {
+              "x": 1.47,
+              "y": 3.0,
+              "z": 0.94
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 1.6,
+              "y": 3.05,
+              "z": 0.9400000000000002
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.26,
+                  "y": 0.1,
+                  "z": 0.24
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.12
+                }
+              }
+            ],
+            "color": "#FFFFFF",
+            "shape": "box",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 1.6,
+                "y": 3.05,
+                "z": 1.06
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.05,
+                "z": 0.94
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.05,
+                "z": 1.18
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 3.12,
+            "material": {
+              "kind": "matte",
+              "restitution": 0.1,
+              "density_kg_m3": 500.0,
+              "friction_static": 0.65,
+              "friction_dynamic": 0.5
+            },
+            "body_type": "static",
+            "volume_m3": 0.00624,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "box",
+            "template": "cyberwave/box@1.0.0",
+            "bbox_size": {
+              "x": 0.26,
+              "y": 0.1,
+              "z": 0.24
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.94,
+              "bbox": {
+                "max": {
+                  "x": 1.73,
+                  "y": 3.1,
+                  "z": 1.18
+                },
+                "min": {
+                  "x": 1.47,
+                  "y": 3.0,
+                  "z": 0.94
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 1.18,
+              "bbox": {
+                "max": {
+                  "x": 1.73,
+                  "y": 3.1,
+                  "z": 1.18
+                },
+                "min": {
+                  "x": 1.47,
+                  "y": 3.0,
+                  "z": 0.94
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/box@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.26,
+                  "y": 0.1,
+                  "z": 0.24
+                },
+                "center": {
+                  "x": 1.6,
+                  "y": 3.05,
+                  "z": 1.06
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.box"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.box",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#FFFFFF",
+            "depth": 0.1,
+            "fixed": true,
+            "width": 0.26,
+            "height": 0.24,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/box",
+          "canonical_kind": "box",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#FFFFFF",
+          "depth": 0.1,
+          "fixed": true,
+          "width": 0.26,
+          "height": 0.24,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/box",
+        "primitive_type": "box",
+        "template_version": "1.0.0",
+        "name": "santa-beard",
+        "position": {
+          "x": 1.6,
+          "y": 3.05,
+          "z": 1.06
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 3.12,
+            "material": {
+              "kind": "matte",
+              "restitution": 0.1,
+              "density_kg_m3": 500.0,
+              "friction_static": 0.65,
+              "friction_dynamic": 0.5
+            },
+            "body_type": "static",
+            "volume_m3": 0.00624,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.box",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/box",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.38,
+          "y": 0.38,
+          "z": 0.07
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 1.79,
+              "y": 3.39,
+              "z": 1.325
+            },
+            "min": {
+              "x": 1.41,
+              "y": 3.01,
+              "z": 1.255
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 1.6,
+              "y": 3.2,
+              "z": 1.2550000000000001
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.38,
+                  "y": 0.38,
+                  "z": 0.07
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.035
+                }
+              }
+            ],
+            "color": "#FFFFFF",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.29
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.255
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.325
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 62.32115,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.007939,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.38,
+              "y": 0.38,
+              "z": 0.07
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 1.255,
+              "bbox": {
+                "max": {
+                  "x": 1.79,
+                  "y": 3.39,
+                  "z": 1.325
+                },
+                "min": {
+                  "x": 1.41,
+                  "y": 3.01,
+                  "z": 1.255
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 1.325,
+              "bbox": {
+                "max": {
+                  "x": 1.79,
+                  "y": 3.39,
+                  "z": 1.325
+                },
+                "min": {
+                  "x": 1.41,
+                  "y": 3.01,
+                  "z": 1.255
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.38,
+                  "y": 0.38,
+                  "z": 0.07
+                },
+                "center": {
+                  "x": 1.6,
+                  "y": 3.2,
+                  "z": 1.29
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#FFFFFF",
+            "fixed": true,
+            "height": 0.07,
+            "radius": 0.19,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#FFFFFF",
+          "fixed": true,
+          "height": 0.07,
+          "radius": 0.19,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "santa-hat-brim",
+        "position": {
+          "x": 1.6,
+          "y": 3.2,
+          "z": 1.29
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 62.32115,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.007939,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.3,
+          "y": 0.3,
+          "z": 0.18
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 1.75,
+              "y": 3.35,
+              "z": 1.5
+            },
+            "min": {
+              "x": 1.45,
+              "y": 3.05,
+              "z": 1.32
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 1.6,
+              "y": 3.2,
+              "z": 1.3199999999999998
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.3,
+                  "y": 0.3,
+                  "z": 0.18
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.09
+                }
+              }
+            ],
+            "color": "#D32F2F",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.41
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.32
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.5
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 99.87555,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.012723,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "explicit"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.3,
+              "y": 0.3,
+              "z": 0.18
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 1.32,
+              "bbox": {
+                "max": {
+                  "x": 1.75,
+                  "y": 3.35,
+                  "z": 1.5
+                },
+                "min": {
+                  "x": 1.45,
+                  "y": 3.05,
+                  "z": 1.32
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 1.5,
+              "bbox": {
+                "max": {
+                  "x": 1.75,
+                  "y": 3.35,
+                  "z": 1.5
+                },
+                "min": {
+                  "x": 1.45,
+                  "y": 3.05,
+                  "z": 1.32
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.3,
+                  "y": 0.3,
+                  "z": 0.18
+                },
+                "center": {
+                  "x": 1.6,
+                  "y": 3.2,
+                  "z": 1.41
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#D32F2F",
+            "fixed": true,
+            "height": 0.18,
+            "radius": 0.15,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#D32F2F",
+          "fixed": true,
+          "height": 0.18,
+          "radius": 0.15,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "santa-hat",
+        "position": {
+          "x": 1.6,
+          "y": 3.2,
+          "z": 1.41
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 99.87555,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.012723,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "explicit"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.1,
+          "y": 0.1,
+          "z": 0.08
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 1.65,
+              "y": 3.25,
+              "z": 1.58
+            },
+            "min": {
+              "x": 1.55,
+              "y": 3.15,
+              "z": 1.5
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 1.6,
+              "y": 3.2,
+              "z": 1.5
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.1,
+                  "y": 0.1,
+                  "z": 0.08
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.04
+                }
+              }
+            ],
+            "color": "#FFFFFF",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.54
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.5
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 1.6,
+                "y": 3.2,
+                "z": 1.58
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 4.9298,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.000628,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "explicit"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.1,
+              "y": 0.1,
+              "z": 0.08
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 1.5,
+              "bbox": {
+                "max": {
+                  "x": 1.65,
+                  "y": 3.25,
+                  "z": 1.58
+                },
+                "min": {
+                  "x": 1.55,
+                  "y": 3.15,
+                  "z": 1.5
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 1.58,
+              "bbox": {
+                "max": {
+                  "x": 1.65,
+                  "y": 3.25,
+                  "z": 1.58
+                },
+                "min": {
+                  "x": 1.55,
+                  "y": 3.15,
+                  "z": 1.5
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.1,
+                  "y": 0.1,
+                  "z": 0.08
+                },
+                "center": {
+                  "x": 1.6,
+                  "y": 3.2,
+                  "z": 1.54
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#FFFFFF",
+            "fixed": true,
+            "height": 0.08,
+            "radius": 0.05,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#FFFFFF",
+          "fixed": true,
+          "height": 0.08,
+          "radius": 0.05,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "santa-hat-tip",
+        "position": {
+          "x": 1.6,
+          "y": 3.2,
+          "z": 1.54
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 4.9298,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.000628,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "explicit"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.12,
+          "y": 0.14,
+          "z": 0.5
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 1.28,
+              "y": 3.27,
+              "z": 1.0
+            },
+            "min": {
+              "x": 1.16,
+              "y": 3.13,
+              "z": 0.5
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 1.22,
+              "y": 3.2,
+              "z": 0.5
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.12,
+                  "y": 0.14,
+                  "z": 0.5
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.25
+                }
+              }
+            ],
+            "color": "#D32F2F",
+            "shape": "box",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 1.22,
+                "y": 3.2,
+                "z": 0.75
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 1.22,
+                "y": 3.2,
+                "z": 0.5
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 1.22,
+                "y": 3.2,
+                "z": 1.0
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 4.2,
+            "material": {
+              "kind": "matte",
+              "restitution": 0.1,
+              "density_kg_m3": 500.0,
+              "friction_static": 0.65,
+              "friction_dynamic": 0.5
+            },
+            "body_type": "static",
+            "volume_m3": 0.0084,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "box",
+            "template": "cyberwave/box@1.0.0",
+            "bbox_size": {
+              "x": 0.12,
+              "y": 0.14,
+              "z": 0.5
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.5,
+              "bbox": {
+                "max": {
+                  "x": 1.28,
+                  "y": 3.27,
+                  "z": 1.0
+                },
+                "min": {
+                  "x": 1.16,
+                  "y": 3.13,
+                  "z": 0.5
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 1.0,
+              "bbox": {
+                "max": {
+                  "x": 1.28,
+                  "y": 3.27,
+                  "z": 1.0
+                },
+                "min": {
+                  "x": 1.16,
+                  "y": 3.13,
+                  "z": 0.5
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/box@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.12,
+                  "y": 0.14,
+                  "z": 0.5
+                },
+                "center": {
+                  "x": 1.22,
+                  "y": 3.2,
+                  "z": 0.75
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.box"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.box",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#D32F2F",
+            "depth": 0.14,
+            "fixed": true,
+            "width": 0.12,
+            "height": 0.5,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/box",
+          "canonical_kind": "box",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#D32F2F",
+          "depth": 0.14,
+          "fixed": true,
+          "width": 0.12,
+          "height": 0.5,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/box",
+        "primitive_type": "box",
+        "template_version": "1.0.0",
+        "name": "santa-arm-west",
+        "position": {
+          "x": 1.22,
+          "y": 3.2,
+          "z": 0.75
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 4.2,
+            "material": {
+              "kind": "matte",
+              "restitution": 0.1,
+              "density_kg_m3": 500.0,
+              "friction_static": 0.65,
+              "friction_dynamic": 0.5
+            },
+            "body_type": "static",
+            "volume_m3": 0.0084,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.box",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/box",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.12,
+          "y": 0.14,
+          "z": 0.5
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 2.04,
+              "y": 3.27,
+              "z": 1.0
+            },
+            "min": {
+              "x": 1.92,
+              "y": 3.13,
+              "z": 0.5
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 1.98,
+              "y": 3.2,
+              "z": 0.5
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.12,
+                  "y": 0.14,
+                  "z": 0.5
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.25
+                }
+              }
+            ],
+            "color": "#D32F2F",
+            "shape": "box",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 1.98,
+                "y": 3.2,
+                "z": 0.75
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 1.98,
+                "y": 3.2,
+                "z": 0.5
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 1.98,
+                "y": 3.2,
+                "z": 1.0
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 4.2,
+            "material": {
+              "kind": "matte",
+              "restitution": 0.1,
+              "density_kg_m3": 500.0,
+              "friction_static": 0.65,
+              "friction_dynamic": 0.5
+            },
+            "body_type": "static",
+            "volume_m3": 0.0084,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "box",
+            "template": "cyberwave/box@1.0.0",
+            "bbox_size": {
+              "x": 0.12,
+              "y": 0.14,
+              "z": 0.5
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.5,
+              "bbox": {
+                "max": {
+                  "x": 2.04,
+                  "y": 3.27,
+                  "z": 1.0
+                },
+                "min": {
+                  "x": 1.92,
+                  "y": 3.13,
+                  "z": 0.5
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 1.0,
+              "bbox": {
+                "max": {
+                  "x": 2.04,
+                  "y": 3.27,
+                  "z": 1.0
+                },
+                "min": {
+                  "x": 1.92,
+                  "y": 3.13,
+                  "z": 0.5
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/box@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.12,
+                  "y": 0.14,
+                  "z": 0.5
+                },
+                "center": {
+                  "x": 1.98,
+                  "y": 3.2,
+                  "z": 0.75
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.box"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.box",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#D32F2F",
+            "depth": 0.14,
+            "fixed": true,
+            "width": 0.12,
+            "height": 0.5,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/box",
+          "canonical_kind": "box",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#D32F2F",
+          "depth": 0.14,
+          "fixed": true,
+          "width": 0.12,
+          "height": 0.5,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/box",
+        "primitive_type": "box",
+        "template_version": "1.0.0",
+        "name": "santa-arm-east",
+        "position": {
+          "x": 1.98,
+          "y": 3.2,
+          "z": 0.75
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 4.2,
+            "material": {
+              "kind": "matte",
+              "restitution": 0.1,
+              "density_kg_m3": 500.0,
+              "friction_static": 0.65,
+              "friction_dynamic": 0.5
+            },
+            "body_type": "static",
+            "volume_m3": 0.0084,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.box",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/box",
+          "template_version": "1.0.0"
+        }
+      }
+    ],
+    "tree": [
+      {
+        "size": {
+          "x": 0.16,
+          "y": 0.16,
+          "z": 0.3
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": -5.32,
+              "y": -0.02,
+              "z": 0.3
+            },
+            "min": {
+              "x": -5.48,
+              "y": -0.18,
+              "z": 0.0
+            }
+          },
+          "pose": {
+            "position": {
+              "x": -5.4,
+              "y": -0.1,
+              "z": 0.0
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.16,
+                  "y": 0.16,
+                  "z": 0.3
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.15
+                }
+              }
+            ],
+            "color": "#795548",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "wood",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 0.15
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 0.0
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 0.3
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 3.6192,
+            "material": {
+              "kind": "wood",
+              "restitution": 0.2,
+              "density_kg_m3": 600.0,
+              "friction_static": 0.5,
+              "friction_dynamic": 0.35
+            },
+            "body_type": "static",
+            "volume_m3": 0.006032,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.16,
+              "y": 0.16,
+              "z": 0.3
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.0,
+              "bbox": {
+                "max": {
+                  "x": -5.32,
+                  "y": -0.02,
+                  "z": 0.3
+                },
+                "min": {
+                  "x": -5.48,
+                  "y": -0.18,
+                  "z": 0.0
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 0.3,
+              "bbox": {
+                "max": {
+                  "x": -5.32,
+                  "y": -0.02,
+                  "z": 0.3
+                },
+                "min": {
+                  "x": -5.48,
+                  "y": -0.18,
+                  "z": 0.0
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.16,
+                  "y": 0.16,
+                  "z": 0.3
+                },
+                "center": {
+                  "x": -5.4,
+                  "y": -0.1,
+                  "z": 0.15
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#795548",
+            "fixed": true,
+            "height": 0.3,
+            "radius": 0.08,
+            "material": "wood",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#795548",
+          "fixed": true,
+          "height": 0.3,
+          "radius": 0.08,
+          "material": "wood",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "tree-trunk",
+        "position": {
+          "x": -5.4,
+          "y": -0.1,
+          "z": 0.15
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 3.6192,
+            "material": {
+              "kind": "wood",
+              "restitution": 0.2,
+              "density_kg_m3": 600.0,
+              "friction_static": 0.5,
+              "friction_dynamic": 0.35
+            },
+            "body_type": "static",
+            "volume_m3": 0.006032,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.8,
+          "y": 0.8,
+          "z": 0.4
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": -5.0,
+              "y": 0.3,
+              "z": 0.7
+            },
+            "min": {
+              "x": -5.8,
+              "y": -0.5,
+              "z": 0.3
+            }
+          },
+          "pose": {
+            "position": {
+              "x": -5.4,
+              "y": -0.1,
+              "z": 0.30000000000000004
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.8,
+                  "y": 0.8,
+                  "z": 0.4
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.2
+                }
+              }
+            ],
+            "color": "#238B45",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 0.5
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 0.3
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 0.7
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 1578.3367,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.201062,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.8,
+              "y": 0.8,
+              "z": 0.4
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.3,
+              "bbox": {
+                "max": {
+                  "x": -5.0,
+                  "y": 0.3,
+                  "z": 0.7
+                },
+                "min": {
+                  "x": -5.8,
+                  "y": -0.5,
+                  "z": 0.3
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 0.7,
+              "bbox": {
+                "max": {
+                  "x": -5.0,
+                  "y": 0.3,
+                  "z": 0.7
+                },
+                "min": {
+                  "x": -5.8,
+                  "y": -0.5,
+                  "z": 0.3
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.8,
+                  "y": 0.8,
+                  "z": 0.4
+                },
+                "center": {
+                  "x": -5.4,
+                  "y": -0.1,
+                  "z": 0.5
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#238B45",
+            "fixed": true,
+            "height": 0.4,
+            "radius": 0.4,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#238B45",
+          "fixed": true,
+          "height": 0.4,
+          "radius": 0.4,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "tree-lower",
+        "position": {
+          "x": -5.4,
+          "y": -0.1,
+          "z": 0.5
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 1578.3367,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.201062,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.56,
+          "y": 0.56,
+          "z": 0.4
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": -5.12,
+              "y": 0.18,
+              "z": 1.1
+            },
+            "min": {
+              "x": -5.68,
+              "y": -0.38,
+              "z": 0.7
+            }
+          },
+          "pose": {
+            "position": {
+              "x": -5.4,
+              "y": -0.1,
+              "z": 0.7
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.56,
+                  "y": 0.56,
+                  "z": 0.4
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.2
+                }
+              }
+            ],
+            "color": "#238B45",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 0.9
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 0.7
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 1.1
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 773.382,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.09852,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.56,
+              "y": 0.56,
+              "z": 0.4
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.7,
+              "bbox": {
+                "max": {
+                  "x": -5.12,
+                  "y": 0.18,
+                  "z": 1.1
+                },
+                "min": {
+                  "x": -5.68,
+                  "y": -0.38,
+                  "z": 0.7
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 1.1,
+              "bbox": {
+                "max": {
+                  "x": -5.12,
+                  "y": 0.18,
+                  "z": 1.1
+                },
+                "min": {
+                  "x": -5.68,
+                  "y": -0.38,
+                  "z": 0.7
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.56,
+                  "y": 0.56,
+                  "z": 0.4
+                },
+                "center": {
+                  "x": -5.4,
+                  "y": -0.1,
+                  "z": 0.9
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#238B45",
+            "fixed": true,
+            "height": 0.4,
+            "radius": 0.28,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#238B45",
+          "fixed": true,
+          "height": 0.4,
+          "radius": 0.28,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "tree-middle",
+        "position": {
+          "x": -5.4,
+          "y": -0.1,
+          "z": 0.9
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 773.382,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.09852,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.32,
+          "y": 0.32,
+          "z": 0.4
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": -5.24,
+              "y": 0.06,
+              "z": 1.5
+            },
+            "min": {
+              "x": -5.56,
+              "y": -0.26,
+              "z": 1.1
+            }
+          },
+          "pose": {
+            "position": {
+              "x": -5.4,
+              "y": -0.1,
+              "z": 1.1
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.32,
+                  "y": 0.32,
+                  "z": 0.4
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.2
+                }
+              }
+            ],
+            "color": "#238B45",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "matte",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 1.3
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 1.1
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": -5.4,
+                "y": -0.1,
+                "z": 1.5
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 252.5345,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.03217,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.32,
+              "y": 0.32,
+              "z": 0.4
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 1.1,
+              "bbox": {
+                "max": {
+                  "x": -5.24,
+                  "y": 0.06,
+                  "z": 1.5
+                },
+                "min": {
+                  "x": -5.56,
+                  "y": -0.26,
+                  "z": 1.1
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 1.5,
+              "bbox": {
+                "max": {
+                  "x": -5.24,
+                  "y": 0.06,
+                  "z": 1.5
+                },
+                "min": {
+                  "x": -5.56,
+                  "y": -0.26,
+                  "z": 1.1
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.32,
+                  "y": 0.32,
+                  "z": 0.4
+                },
+                "center": {
+                  "x": -5.4,
+                  "y": -0.1,
+                  "z": 1.3
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#238B45",
+            "fixed": true,
+            "height": 0.4,
+            "radius": 0.16,
+            "material": "matte",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#238B45",
+          "fixed": true,
+          "height": 0.4,
+          "radius": 0.16,
+          "material": "matte",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "tree-upper",
+        "position": {
+          "x": -5.4,
+          "y": -0.1,
+          "z": 1.3
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 252.5345,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.03217,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      }
+    ],
+    "standing-barrel-1": [
+      {
+        "size": {
+          "x": 0.34,
+          "y": 0.34,
+          "z": 0.8
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 3.49,
+              "y": -3.33,
+              "z": 0.8
+            },
+            "min": {
+              "x": 3.15,
+              "y": -3.67,
+              "z": 0.0
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 3.32,
+              "y": -3.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.34,
+                  "y": 0.34,
+                  "z": 0.8
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.4
+                }
+              }
+            ],
+            "color": "#F57C00",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "metal",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 3.32,
+                "y": -3.5,
+                "z": 0.4
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 3.32,
+                "y": -3.5,
+                "z": 0.0
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 3.32,
+                "y": -3.5,
+                "z": 0.8
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 570.1769,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.072634,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.34,
+              "y": 0.34,
+              "z": 0.8
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.0,
+              "bbox": {
+                "max": {
+                  "x": 3.49,
+                  "y": -3.33,
+                  "z": 0.8
+                },
+                "min": {
+                  "x": 3.15,
+                  "y": -3.67,
+                  "z": 0.0
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 0.8,
+              "bbox": {
+                "max": {
+                  "x": 3.49,
+                  "y": -3.33,
+                  "z": 0.8
+                },
+                "min": {
+                  "x": 3.15,
+                  "y": -3.67,
+                  "z": 0.0
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.34,
+                  "y": 0.34,
+                  "z": 0.8
+                },
+                "center": {
+                  "x": 3.32,
+                  "y": -3.5,
+                  "z": 0.4
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#F57C00",
+            "fixed": true,
+            "height": 0.8,
+            "radius": 0.17,
+            "material": "metal",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#F57C00",
+          "fixed": true,
+          "height": 0.8,
+          "radius": 0.17,
+          "material": "metal",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "barrel-1",
+        "position": {
+          "x": 3.32,
+          "y": -3.5,
+          "z": 0.4
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 570.1769,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.072634,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.35,
+          "y": 0.35,
+          "z": 0.08
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 3.495,
+              "y": -3.325,
+              "z": 0.44
+            },
+            "min": {
+              "x": 3.145,
+              "y": -3.675,
+              "z": 0.36
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 3.32,
+              "y": -3.5,
+              "z": 0.36000000000000004
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.35,
+                  "y": 0.35,
+                  "z": 0.08
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.04
+                }
+              }
+            ],
+            "color": "#000000",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "metal",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 3.32,
+                "y": -3.5,
+                "z": 0.4
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 3.32,
+                "y": -3.5,
+                "z": 0.36
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 3.32,
+                "y": -3.5,
+                "z": 0.44
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 60.42145,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.007697,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.35,
+              "y": 0.35,
+              "z": 0.08
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.36,
+              "bbox": {
+                "max": {
+                  "x": 3.495,
+                  "y": -3.325,
+                  "z": 0.44
+                },
+                "min": {
+                  "x": 3.145,
+                  "y": -3.675,
+                  "z": 0.36
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 0.44,
+              "bbox": {
+                "max": {
+                  "x": 3.495,
+                  "y": -3.325,
+                  "z": 0.44
+                },
+                "min": {
+                  "x": 3.145,
+                  "y": -3.675,
+                  "z": 0.36
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.35,
+                  "y": 0.35,
+                  "z": 0.08
+                },
+                "center": {
+                  "x": 3.32,
+                  "y": -3.5,
+                  "z": 0.4
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#000000",
+            "fixed": true,
+            "height": 0.08,
+            "radius": 0.175,
+            "material": "metal",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#000000",
+          "fixed": true,
+          "height": 0.08,
+          "radius": 0.175,
+          "material": "metal",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "barrel-1-ring",
+        "position": {
+          "x": 3.32,
+          "y": -3.5,
+          "z": 0.4
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 60.42145,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.007697,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      }
+    ],
+    "standing-barrel-2": [
+      {
+        "size": {
+          "x": 0.34,
+          "y": 0.34,
+          "z": 0.8
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 3.89,
+              "y": -3.33,
+              "z": 0.8
+            },
+            "min": {
+              "x": 3.55,
+              "y": -3.67,
+              "z": 0.0
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 3.72,
+              "y": -3.5,
+              "z": 0.0
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.34,
+                  "y": 0.34,
+                  "z": 0.8
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.4
+                }
+              }
+            ],
+            "color": "#F57C00",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "metal",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 3.72,
+                "y": -3.5,
+                "z": 0.4
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 3.72,
+                "y": -3.5,
+                "z": 0.0
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 3.72,
+                "y": -3.5,
+                "z": 0.8
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 570.1769,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.072634,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.34,
+              "y": 0.34,
+              "z": 0.8
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.0,
+              "bbox": {
+                "max": {
+                  "x": 3.89,
+                  "y": -3.33,
+                  "z": 0.8
+                },
+                "min": {
+                  "x": 3.55,
+                  "y": -3.67,
+                  "z": 0.0
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 0.8,
+              "bbox": {
+                "max": {
+                  "x": 3.89,
+                  "y": -3.33,
+                  "z": 0.8
+                },
+                "min": {
+                  "x": 3.55,
+                  "y": -3.67,
+                  "z": 0.0
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.34,
+                  "y": 0.34,
+                  "z": 0.8
+                },
+                "center": {
+                  "x": 3.72,
+                  "y": -3.5,
+                  "z": 0.4
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#F57C00",
+            "fixed": true,
+            "height": 0.8,
+            "radius": 0.17,
+            "material": "metal",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#F57C00",
+          "fixed": true,
+          "height": 0.8,
+          "radius": 0.17,
+          "material": "metal",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "barrel-2",
+        "position": {
+          "x": 3.72,
+          "y": -3.5,
+          "z": 0.4
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 570.1769,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.072634,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      },
+      {
+        "size": {
+          "x": 0.35,
+          "y": 0.35,
+          "z": 0.08
+        },
+        "locked": false,
+        "visible": true,
+        "compiled": {
+          "bbox": {
+            "max": {
+              "x": 3.895,
+              "y": -3.325,
+              "z": 0.44
+            },
+            "min": {
+              "x": 3.545,
+              "y": -3.675,
+              "z": 0.36
+            }
+          },
+          "pose": {
+            "position": {
+              "x": 3.72,
+              "y": -3.5,
+              "z": 0.36000000000000004
+            },
+            "rotation": {
+              "w": 1.0,
+              "x": 0.0,
+              "y": 0.0,
+              "z": 0.0
+            }
+          },
+          "visual": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.35,
+                  "y": 0.35,
+                  "z": 0.08
+                },
+                "center": {
+                  "x": 0.0,
+                  "y": 0.0,
+                  "z": 0.04
+                }
+              }
+            ],
+            "color": "#000000",
+            "shape": "cylinder",
+            "backend": "inline_primitive",
+            "material": "metal",
+            "box_count": 1
+          },
+          "anchors": [
+            {
+              "name": "center",
+              "position": {
+                "x": 3.72,
+                "y": -3.5,
+                "z": 0.4
+              }
+            },
+            {
+              "name": "floor_center",
+              "position": {
+                "x": 3.72,
+                "y": -3.5,
+                "z": 0.36
+              }
+            },
+            {
+              "name": "top_center",
+              "position": {
+                "x": 3.72,
+                "y": -3.5,
+                "z": 0.44
+              }
+            }
+          ],
+          "physics": {
+            "docked": true,
+            "mass_kg": 60.42145,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.007697,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "summary": {
+            "kind": "cylinder",
+            "template": "cyberwave/cylinder@1.0.0",
+            "bbox_size": {
+              "x": 0.35,
+              "y": 0.35,
+              "z": 0.08
+            },
+            "box_count": 1,
+            "spatial_traits": [],
+            "generator_backend": "inline_primitive"
+          },
+          "surfaces": [
+            {
+              "z": 0.36,
+              "bbox": {
+                "max": {
+                  "x": 3.895,
+                  "y": -3.325,
+                  "z": 0.44
+                },
+                "min": {
+                  "x": 3.545,
+                  "y": -3.675,
+                  "z": 0.36
+                }
+              },
+              "name": "footprint",
+              "plane": "XY"
+            },
+            {
+              "z": 0.44,
+              "bbox": {
+                "max": {
+                  "x": 3.895,
+                  "y": -3.325,
+                  "z": 0.44
+                },
+                "min": {
+                  "x": 3.545,
+                  "y": -3.675,
+                  "z": 0.36
+                }
+              },
+              "name": "top",
+              "plane": "XY"
+            }
+          ],
+          "warnings": [],
+          "artifacts": [
+            {
+              "uri": "procedural://cyberwave/cylinder@1.0.0",
+              "type": "procedural_ref",
+              "generated_files": []
+            }
+          ],
+          "collision": {
+            "boxes": [
+              {
+                "size": {
+                  "x": 0.35,
+                  "y": 0.35,
+                  "z": 0.08
+                },
+                "center": {
+                  "x": 3.72,
+                  "y": -3.5,
+                  "z": 0.4
+                }
+              }
+            ],
+            "backend": "oriented_boxes",
+            "source_generator": "cyberwave.inline_primitive.cylinder"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "parameters": {
+            "color": "#000000",
+            "fixed": true,
+            "height": 0.08,
+            "radius": 0.175,
+            "material": "metal",
+            "body_type": "static"
+          },
+          "template_key": "cyberwave/cylinder",
+          "canonical_kind": "cylinder",
+          "template_version": "1.0.0"
+        },
+        "fixed_base": true,
+        "parameters": {
+          "color": "#000000",
+          "fixed": true,
+          "height": 0.08,
+          "radius": 0.175,
+          "material": "metal",
+          "body_type": "static"
+        },
+        "template_key": "cyberwave/cylinder",
+        "primitive_type": "cylinder",
+        "template_version": "1.0.0",
+        "name": "barrel-2-ring",
+        "position": {
+          "x": 3.72,
+          "y": -3.5,
+          "z": 0.4
+        },
+        "rotation": {
+          "w": 1.0,
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        },
+        "metadata": {
+          "physics": {
+            "docked": true,
+            "mass_kg": 60.42145,
+            "material": {
+              "kind": "metal",
+              "restitution": 0.05,
+              "density_kg_m3": 7850.0,
+              "friction_static": 0.55,
+              "friction_dynamic": 0.4
+            },
+            "body_type": "static",
+            "volume_m3": 0.007697,
+            "fixed_base": true,
+            "mass_source": "static_fixture",
+            "disable_collision": false,
+            "fixed_base_source": "parameters"
+          },
+          "generator": {
+            "id": "cyberwave.inline_primitive.cylinder",
+            "backend": "inline_primitive",
+            "version": "1.0.0"
+          },
+          "template_key": "cyberwave/cylinder",
+          "template_version": "1.0.0"
+        }
+      }
+    ]
+  }
+}

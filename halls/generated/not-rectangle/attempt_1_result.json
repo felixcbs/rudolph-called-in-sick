@@ -1,0 +1,13 @@
+{
+  "attempt": 1,
+  "brief": "The outline is not a rectangle, for example L, T or U.",
+  "seed": 3303,
+  "accepted": true,
+  "errors": [],
+  "size_m": [
+    13.6,
+    8.8
+  ],
+  "tour_s": 270,
+  "file": "halls/generated/not-rectangle/attempt_1.json"
+}

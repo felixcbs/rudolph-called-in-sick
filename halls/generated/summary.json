@@ -1,0 +1,108 @@
+[
+  {
+    "brief": "corridor-side",
+    "seed": 1101,
+    "accepted": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "accepted": true,
+        "errors": [],
+        "size_m": [
+          16.0,
+          5.4
+        ],
+        "tour_s": 255
+      }
+    ],
+    "hall": "single-side-corridor",
+    "size_m": [
+      16.0,
+      5.4
+    ],
+    "tour_s": 255,
+    "file": "halls/generated/corridor-side/accepted.json"
+  },
+  {
+    "brief": "rooms-behind",
+    "seed": 2202,
+    "accepted": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "accepted": true,
+        "errors": [],
+        "size_m": [
+          10.4,
+          8.6
+        ],
+        "tour_s": 246
+      }
+    ],
+    "hall": "l-hall-backrooms",
+    "size_m": [
+      10.4,
+      8.6
+    ],
+    "tour_s": 246,
+    "file": "halls/generated/rooms-behind/accepted.json"
+  },
+  {
+    "brief": "not-rectangle",
+    "seed": 3303,
+    "accepted": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "accepted": true,
+        "errors": [],
+        "size_m": [
+          13.6,
+          8.8
+        ],
+        "tour_s": 270
+      }
+    ],
+    "hall": "l-hall-3303",
+    "size_m": [
+      13.6,
+      8.8
+    ],
+    "tour_s": 270,
+    "file": "halls/generated/not-rectangle/accepted.json"
+  },
+  {
+    "brief": "free-different",
+    "seed": 4404,
+    "accepted": true,
+    "attempts": [
+      {
+        "attempt": 1,
+        "accepted": false,
+        "errors": [
+          "ValueError: model reply has no JSON object"
+        ],
+        "size_m": null,
+        "tour_s": null
+      },
+      {
+        "attempt": 2,
+        "accepted": true,
+        "errors": [],
+        "size_m": [
+          12.6,
+          10.5
+        ],
+        "tour_s": 257
+      }
+    ],
+    "note": "retried after truncated JSON replies; first six attempts kept in free-different-truncated",
+    "hall": "l-hall",
+    "size_m": [
+      12.6,
+      10.5
+    ],
+    "tour_s": 257,
+    "file": "halls/generated/free-different/accepted.json"
+  }
+]
