@@ -1,0 +1,22 @@
+#!/bin/sh
+# The one check for this project. Add a block per package, not a separate command.
+set -eu
+cd "$(dirname "$0")"
+checks=0
+
+step() { echo "> $*"; "$@"; checks=$((checks + 1)); }
+
+# No test may reach the robot, so nothing below sees its key.
+unset CYBERWAVE_API_KEY
+
+# The finder in python/ is a Python project. Its tests do not need the robot.
+if [ -f python/pyproject.toml ]; then
+    step uv sync --project python --frozen --extra dev
+    step uv run --project python --frozen sh -c 'cd python && ruff check . && pytest -q'
+fi
+
+if [ "$checks" -eq 0 ]; then
+    echo "verify: nothing was checked" >&2
+    exit 1
+fi
+echo "verify: $checks checks passed"
