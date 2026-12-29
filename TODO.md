@@ -22,5 +22,5 @@
 
 ## Later
 
-- [ ] Read orders and stock from SAP S/4HANA and post approved changes there, instead of `data/stock.json`
+- [ ] Read orders and stock from SAP S/4HANA and post approved changes there, instead of `python/data/stock.json`
 - [ ] Test on a real Go2, with onboard localisation and obstacle detection

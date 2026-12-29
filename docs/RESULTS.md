@@ -47,7 +47,7 @@ No collision and no abort. Missions b and c visited the fireplace first. Mission
 
 ### Scene check
 
-Stored scene matched the specification: 25 objects, ribbons, five waypoints, floor z `-0.01`, robot start `(0.5, -1.8)`. Snapshot: `scene/scene_snapshot.json`.
+Stored scene matched the specification: 25 objects, ribbons, five waypoints, floor z `-0.01`, robot start `(0.5, -1.8)`. Snapshot: `python/scene/scene_snapshot.json`.
 
 ### Known limitations
 

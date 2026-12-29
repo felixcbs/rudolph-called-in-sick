@@ -85,13 +85,14 @@ flowchart TB
   style cyberwave fill:transparent,stroke:#7c8fb8
 ```
 
-This repository contains the finder service. For now, a local web page takes the place of the SAP app and `data/stock.json` the place of S/4HANA. The page already uses the [HTTP API](docs/contract.md) intended for the app.
+This repository contains the finder service in `python/`. For now, a local web page takes the place of the SAP app and `python/data/stock.json` the place of S/4HANA. The page already uses the [HTTP API](docs/contract.md) intended for the app.
 
 ## Quick start
 
 You need macOS for the demo script, Python 3.12, [uv](https://docs.astral.sh/uv/), a Cyberwave account with a Go2 environment, and an OpenAI-compatible model endpoint.
 
 ```bash
+cd python
 uv venv --python 3.12 .venv
 source .venv/bin/activate
 uv pip install -e ".[dev]"
@@ -118,7 +119,7 @@ The script copies the environment, builds the plant in the copy and starts a sim
 
 > Order 2412 is waiting for the blue present with the white ribbon.
 
-Ctrl+C ends the demo and the simulation. An approved change stays in `data/stock.json`. Run `git checkout data/stock.json` to reset it.
+Ctrl+C ends the demo and the simulation. An approved change stays in `python/data/stock.json`. Run `git checkout python/data/stock.json` to reset it.
 
 Run the tests, no simulation needed:
 
@@ -128,7 +129,7 @@ pytest
 
 ## Status
 
-We have completed a first full search in our demo plant, from the chat message to the proposed correction ([results](docs/RESULTS.md)). Next, we will run the search in [four more layouts](halls/test-series) with different rooms and doors.
+We have completed a first full search in our demo plant, from the chat message to the proposed correction ([results](docs/RESULTS.md)). Next, we will run the search in [four more layouts](python/halls/test-series) with different rooms and doors.
 
 Success rate across all layouts: tbd
 
